@@ -1,20 +1,263 @@
+
 <!DOCTYPE html>
-<html>
-	<head>
-		<title>Sri Ponnam</title>
-		<script src="https://cdn.tailwindcss.com"></script>
-	</head>
-	<body>
-		<h1 class="text-orange-500 text-3xl font-bold">Sri Ponnam`s Portifolio</h1>
-		<p class="text-lg">I'm a technology enthusiast, gamer, and aspiring software engineer who loves building things, exploring new ideas, and turning ambitious dreams into reality. I'm passionate about coding, game development, and creating technology that can make a difference.</p>
-		<h2 class="text-2xl font-semibold">About Me</h2>
-		<p class="text-base">I'm someone who loves technology, gaming, and learning new things. 
-		I enjoy building projects, exploring new ideas, and challenging myself 
-		to solve problems. I also love dogs and have a huge interest in mysteries, 
-		unsolved cases, and investigations. I enjoy learning about mysterious 
-		events, following cases, and trying to solve the mysteries myself while 
-		watching them unfold.
-		</p>
-		<img src="https://images.openai.com/static-rsc-4/pXCsE2fbldK3i_0IXdBGUY_iJ9oIWk8gutICV4EcFl3aHkRJhexGZShdgGT6N5VAPW7ZYCOZnici1dQ__vbupcfz5xQQ5sbQ02Q2RvnfHF4Rv8JAT7H0MZSU1QSWXqm5IisJPc4ODChHoBLe5PWyJ4jXy2KJpfakpGlunhdPg03jeEgruVvLAEkWYSNHS5u-?purpose=fullsize" alt="Godzilla in his evolved pink form roaring with glowing dorsal plates" width="600">
-	</body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sri Ponnam | Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b0b0c;
+            color: #ededed;
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Barlow Condensed', sans-serif;
+        }
+
+        /* Subtle carbon-fibre pattern */
+        .carbon {
+            background-color: #141414;
+            background-image:
+                repeating-linear-gradient(
+                    45deg,
+                    #191919 0px,
+                    #191919 2px,
+                    #111 2px,
+                    #111 4px
+                );
+        }
+
+        .accent {
+            color: #e04432;
+        }
+
+        .orange {
+            color: #ed762d;
+        }
+
+        .project {
+            background: #151516;
+            border: 1px solid #292929;
+            transition: border-color 0.2s ease;
+        }
+
+        .project:hover {
+            border-color: #e04432;
+        }
+
+        .nav-link {
+            color: #a3a3a3;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: #ed762d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="border-b border-neutral-800">
+        <nav class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <a href="#" class="text-2xl font-bold tracking-wide">
+                SRI<span class="accent">.</span>
+            </a>
+
+            <div class="flex gap-5 text-sm">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#interests" class="nav-link">Interests</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main class="max-w-6xl mx-auto px-6">
+
+        <!-- Introduction -->
+        <section class="py-24 md:py-32">
+
+            <p class="orange uppercase tracking-widest text-xs mb-5">
+                Personal Portfolio
+            </p>
+
+            <h1 class="text-6xl md:text-8xl font-extrabold uppercase leading-none">
+                Sri Ponnam<span class="accent">.</span>
+            </h1>
+
+            <div class="w-16 h-1 bg-red-600 mt-7 mb-8"></div>
+
+            <p class="text-neutral-400 text-base md:text-lg leading-relaxed max-w-2xl">
+                I'm a technology enthusiast, gamer, and aspiring software engineer who loves building things, exploring new ideas, and turning ambitious dreams into reality. I'm passionate about coding, game development, and creating technology that can make a difference.
+            </p>
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="py-16 border-t border-neutral-800">
+
+            <h2 class="text-4xl uppercase font-bold mb-8">
+                About Me
+            </h2>
+
+            <div class="carbon border border-neutral-800 p-7 md:p-10 rounded-lg">
+
+                <p class="text-neutral-300 leading-8 max-w-3xl">
+                    I'm someone who loves technology, gaming, and learning new things. 
+                    I enjoy building projects, exploring new ideas, and challenging myself 
+                    to solve problems. I also love dogs and have a huge interest in mysteries, 
+                    unsolved cases, and investigations. I enjoy learning about mysterious 
+                    events, following cases, and trying to solve the mysteries myself while 
+                    watching them unfold.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+        <section id="projects" class="py-16 border-t border-neutral-800">
+
+            <h2 class="text-4xl uppercase font-bold mb-3">
+                Projects
+            </h2>
+
+            <p class="text-neutral-500 text-sm mb-8">
+                Things I've built and areas I'm exploring.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                <div class="project p-6 rounded-lg">
+                    <h3 class="text-2xl uppercase">OVERDRIVE</h3>
+                    <p class="text-neutral-500 text-sm mt-2">
+                        A spinning-top arena game developed with Godot.
+                    </p>
+                    <p class="text-xs text-neutral-600 mt-4">GAME DEVELOPMENT</p>
+                </div>
+
+                <div class="project p-6 rounded-lg">
+                    <h3 class="text-2xl uppercase">Roblox Development</h3>
+                    <p class="text-neutral-500 text-sm mt-2">
+                        Exploring game design and building experiences in Roblox Studio.
+                    </p>
+                    <p class="text-xs text-neutral-600 mt-4">GAME DEVELOPMENT</p>
+                </div>
+
+                <div class="project p-6 rounded-lg">
+                    <h3 class="text-2xl uppercase">Minecraft Projects</h3>
+                    <p class="text-neutral-500 text-sm mt-2">
+                        Working with Minecraft worlds, servers, and modifications.
+                    </p>
+                    <p class="text-xs text-neutral-600 mt-4">GAMING / DEVELOPMENT</p>
+                </div>
+
+                <div class="project p-6 rounded-lg">
+                    <h3 class="text-2xl uppercase">Technology Experiments</h3>
+                    <p class="text-neutral-500 text-sm mt-2">
+                        Exploring programming, software, and new technology.
+                    </p>
+                    <p class="text-xs text-neutral-600 mt-4">TECHNOLOGY</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Currently Learning -->
+        <section class="py-16 border-t border-neutral-800">
+
+            <h2 class="text-4xl uppercase font-bold mb-6">
+                Currently Learning
+            </h2>
+
+            <div class="flex flex-wrap gap-3">
+
+                <span class="border border-neutral-700 px-4 py-2 rounded text-sm">
+                    C#
+                </span>
+
+                <span class="border border-neutral-700 px-4 py-2 rounded text-sm">
+                    Python
+                </span>
+
+                <span class="border border-neutral-700 px-4 py-2 rounded text-sm">
+                    Game Development
+                </span>
+
+                <span class="border border-neutral-700 px-4 py-2 rounded text-sm">
+                    Software Development
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Interests -->
+        <section id="interests" class="py-16 border-t border-neutral-800">
+
+            <h2 class="text-4xl uppercase font-bold mb-6">
+                Interests
+            </h2>
+
+            <p class="text-neutral-400 leading-8 max-w-2xl">
+                Outside of development, I enjoy playing Minecraft, Rocket League, and Roblox. I'm also interested in computer hardware, software, game design, and emerging technology.
+            </p>
+
+        </section>
+
+
+        <!-- Goals -->
+        <section class="py-16 border-t border-neutral-800">
+
+            <h2 class="text-4xl uppercase font-bold mb-6">
+                Goals
+            </h2>
+
+            <p class="text-neutral-400 leading-8 max-w-2xl">
+                My goal is to become a software engineer, continue developing my technical skills, and eventually create my own technology company.
+            </p>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="border-t border-neutral-800 py-8 mt-8">
+
+            <p class="text-sm text-neutral-500">
+                Sri Ponnam
+            </p>
+
+            <p class="text-xs text-neutral-700 mt-2">
+                Personal Portfolio
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
 </html>
