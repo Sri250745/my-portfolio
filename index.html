@@ -4,114 +4,453 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sri Ponnam</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+
+    <meta name="description" content="Sri Ponnam's developer portfolio, featuring software development, game development, personal projects, and technology experiments.">
+
+    <title>Sri Ponnam | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
-<body class="bg-neutral-950 text-white">
+<body>
 
-    <header class="p-6 border-b border-neutral-800">
-        <nav class="max-w-5xl mx-auto flex justify-between items-center">
-            <h1 class="text-xl font-bold">Sri Ponnam</h1>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">SP<span>.</span></a>
 
-            <div class="flex gap-5 text-sm text-neutral-400">
-                <a href="#about" class="hover:text-red-500">About</a>
-                <a href="#projects" class="hover:text-red-500">Projects</a>
-                <a href="#interests" class="hover:text-red-500">Interests</a>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#interests">Interests</a>
+                <a href="#learning">Learning</a>
+                <a href="#goals">Goals</a>
+                <a href="#contact">Contact</a>
             </div>
         </nav>
     </header>
 
-    <main class="max-w-5xl mx-auto px-6">
+    <main>
 
-        <section class="py-24">
-            <h2 class="text-5xl md:text-7xl font-bold">
-                Hey, I'm Sri<span class="text-red-500">.</span>
-            </h2>
+        <!-- HOME -->
 
-            <p class="text-neutral-400 mt-6 max-w-2xl leading-7">
-                I'm a technology enthusiast, gamer, and aspiring software engineer who loves building things, exploring new ideas, and turning ambitious dreams into reality. I'm passionate about coding, game development, and creating technology that can make a difference.
-            </p>
+        <section class="hero" id="home">
+            <div class="hero-content">
+
+                <p class="eyebrow">DEVELOPER PORTFOLIO</p>
+
+                <h1>
+                    Hey, I'm Sri<span>.</span>
+                </h1>
+
+                <h2>
+                    Technology enthusiast.
+                    <span>Aspiring software engineer.</span>
+                </h2>
+
+                <p class="hero-description">
+                    I enjoy building things, experimenting with technology,
+                    and turning ideas into projects. My interests range from
+                    software and game development to exploring new technologies.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="button button-primary">
+                        Explore my projects
+                    </a>
+
+                    <a href="#about" class="button button-secondary">
+                        About me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+                <span>01</span>
+                <span>BUILD. EXPLORE. CREATE.</span>
+            </div>
         </section>
 
-        <section id="about" class="py-12 border-t border-neutral-800">
-            <h2 class="text-3xl font-bold mb-5">About me</h2>
 
-            <p class="text-neutral-400 leading-7 max-w-2xl">
-                I'm someone who loves technology, gaming, and learning new things. 
-                I enjoy building projects, exploring new ideas, and challenging myself 
-                to solve problems. I also love dogs and have a huge interest in mysteries, 
-                unsolved cases, and investigations. I enjoy learning about mysterious 
-                events, following cases, and trying to solve the mysteries myself while 
-                watching them unfold.
-            </p>
+        <!-- ABOUT -->
+
+        <section class="section" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Who I am<span>.</span></h2>
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    I'm Sri, a technology enthusiast with a strong interest
+                    in software engineering, programming, and game development.
+                    I like exploring how technology works and finding ways
+                    to turn ideas into something people can actually use or experience.
+                </p>
+
+                <p>
+                    A lot of my learning happens through personal projects.
+                    I've experimented with building games, websites, and
+                    other small technology projects. I enjoy figuring things
+                    out, solving problems, and improving something each time
+                    I work on it.
+                </p>
+
+                <p>
+                    I'm interested in more than just writing code.
+                    I also enjoy thinking about how products are designed,
+                    how technology can solve problems, and how an idea
+                    could eventually become something bigger.
+                </p>
+
+            </div>
+
         </section>
 
-        <section id="projects" class="py-12 border-t border-neutral-800">
-            <h2 class="text-3xl font-bold mb-5">Projects</h2>
 
-            <div class="grid md:grid-cols-2 gap-4">
+        <!-- PROJECTS -->
 
-                <div class="bg-neutral-900 border border-neutral-800 rounded-lg p-5">
-                    <h3 class="text-xl font-semibold">OVERDRIVE</h3>
-                    <p class="text-neutral-400 text-sm mt-2">
-                        A game I made using Godot.
+        <section class="section" id="projects">
+
+            <div class="section-heading">
+                <p class="eyebrow">THINGS I'VE WORKED ON</p>
+                <h2>My projects<span>.</span></h2>
+
+                <p class="section-description">
+                    Games, websites, experiments, and ideas I'm exploring.
+                    Some are finished, while others are still being developed.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">01</span>
+                        <span class="project-status">RELEASED</span>
+                    </div>
+
+                    <h3>OVERDRIVE</h3>
+
+                    <p>
+                        A fast-paced arcade game developed in Godot
+                        for a game jam. The project involved designing
+                        gameplay mechanics and building a complete
+                        playable experience within a limited timeframe.
+                    </p>
+
+                    <span class="project-category">GAME DEVELOPMENT</span>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">02</span>
+                        <span class="project-status">IN DEVELOPMENT</span>
+                    </div>
+
+                    <h3>GameStats</h3>
+
+                    <p>
+                        A gaming statistics dashboard starting with
+                        Rocket League. The goal is to organize match
+                        history, wins, losses, ranks, and performance
+                        information into one place.
+                    </p>
+
+                    <span class="project-category">WEB DEVELOPMENT</span>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">03</span>
+                        <span class="project-status">EARLY DEVELOPMENT</span>
+                    </div>
+
+                    <h3>Sentinel Lockdown</h3>
+
+                    <p>
+                        A creature-containment game built around
+                        different creatures, each with their own
+                        abilities and weaknesses. Players must respond
+                        to containment failures and evacuate people
+                        through different routes depending on the threat.
+                    </p>
+
+                    <span class="project-category">GAME DESIGN</span>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">04</span>
+                        <span class="project-status">CONCEPT</span>
+                    </div>
+
+                    <h3>Outland</h3>
+
+                    <p>
+                        An off-roading and exploration game concept
+                        focused on vehicles, challenging terrain,
+                        and discovering different environments.
+                    </p>
+
+                    <span class="project-category">GAME DEVELOPMENT</span>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">05</span>
+                        <span class="project-status">CONCEPT</span>
+                    </div>
+
+                    <h3>WildAtlas</h3>
+
+                    <p>
+                        A wildlife exploration concept focused on
+                        discovering animals and their natural
+                        environments, with educational information
+                        about the wildlife players encounter.
+                    </p>
+
+                    <span class="project-category">GAME DESIGN</span>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">06</span>
+                        <span class="project-status">CONCEPT</span>
+                    </div>
+
+                    <h3>Earth Restoration</h3>
+
+                    <p>
+                        A Roblox game concept about restoring
+                        damaged environments through planting,
+                        exploration, and bringing nature back
+                        to different areas.
+                    </p>
+
+                    <span class="project-category">ROBLOX DEVELOPMENT</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERESTS -->
+
+        <section class="section" id="interests">
+
+            <div class="section-heading">
+                <p class="eyebrow">OUTSIDE THE CODE</p>
+                <h2>My interests<span>.</span></h2>
+            </div>
+
+            <div class="learning-grid">
+
+                <div class="learning-item">
+                    <h3>Gaming</h3>
+                    <p>
+                        Minecraft, Rocket League, Roblox, and
+                        exploring how games are designed and developed.
                     </p>
                 </div>
 
-                <div class="bg-neutral-900 border border-neutral-800 rounded-lg p-5">
-                    <h3 class="text-xl font-semibold">Roblox</h3>
-                    <p class="text-neutral-400 text-sm mt-2">
-                        Roblox game development projects.
+                <div class="learning-item">
+                    <h3>Automotive</h3>
+                    <p>
+                        Cars, off-roading, vehicle technology,
+                        and automotive design.
                     </p>
                 </div>
 
-                <div class="bg-neutral-900 border border-neutral-800 rounded-lg p-5">
-                    <h3 class="text-xl font-semibold">Minecraft</h3>
-                    <p class="text-neutral-400 text-sm mt-2">
-                        Minecraft worlds, servers, and modding.
+                <div class="learning-item">
+                    <h3>Technology</h3>
+                    <p>
+                        Computers, hardware, emerging technology,
+                        software, and interesting technical projects.
                     </p>
                 </div>
 
-                <div class="bg-neutral-900 border border-neutral-800 rounded-lg p-5">
-                    <h3 class="text-xl font-semibold">Other experiments</h3>
-                    <p class="text-neutral-400 text-sm mt-2">
-                        Random coding and technology projects.
+                <div class="learning-item">
+                    <h3>Mysteries and Investigations</h3>
+                    <p>
+                        Unsolved mysteries, investigations,
+                        historical cases, and understanding
+                        how different pieces of information connect.
+                    </p>
+                </div>
+
+                <div class="learning-item">
+                    <h3>Animals and Nature</h3>
+                    <p>
+                        Wildlife, dogs, different animal species,
+                        and the natural world.
                     </p>
                 </div>
 
             </div>
+
         </section>
 
-        <section id="interests" class="py-12 border-t border-neutral-800">
-            <h2 class="text-3xl font-bold mb-5">Interests</h2>
 
-            <p class="text-neutral-400 leading-7">
-                Outside of coding, I enjoy playing Minecraft, Rocket League, and Roblox. 
-                I'm also interested in computers, hardware, and new technology.
-            </p>
+        <!-- LEARNING -->
+
+        <section class="section" id="learning">
+
+            <div class="section-heading">
+                <p class="eyebrow">CURRENTLY EXPLORING</p>
+                <h2>What I'm learning<span>.</span></h2>
+            </div>
+
+            <div class="learning-grid">
+
+                <div class="learning-item">
+                    <h3>Programming</h3>
+                    <p>
+                        Improving my programming skills and
+                        understanding how software is built.
+                    </p>
+                </div>
+
+                <div class="learning-item">
+                    <h3>Web Development</h3>
+                    <p>
+                        Learning HTML, CSS, and JavaScript
+                        through practical website projects.
+                    </p>
+                </div>
+
+                <div class="learning-item">
+                    <h3>Game Development</h3>
+                    <p>
+                        Exploring game engines, gameplay systems,
+                        mechanics, and interactive experiences.
+                    </p>
+                </div>
+
+                <div class="learning-item">
+                    <h3>Software Engineering</h3>
+                    <p>
+                        Learning about problem-solving,
+                        application development, and software design.
+                    </p>
+                </div>
+
+            </div>
+
         </section>
 
-        <section class="py-12 border-t border-neutral-800">
-            <h2 class="text-3xl font-bold mb-5">What I'm learning</h2>
 
-            <p class="text-neutral-400 leading-7">
-                I'm learning more about programming, software development, and game development.
-            </p>
+        <!-- FAVORITE TECHNOLOGY -->
+
+        <section class="section" id="technology">
+
+            <div class="section-heading">
+                <p class="eyebrow">TECH I FIND INTERESTING</p>
+                <h2>Technology<span>.</span></h2>
+            </div>
+
+            <div class="learning-grid">
+
+                <div class="learning-item">
+                    <h3>PC Hardware</h3>
+                    <p>
+                        Computer components, GPUs, processors,
+                        performance, and hardware development.
+                    </p>
+                </div>
+
+                <div class="learning-item">
+                    <h3>Artificial Intelligence</h3>
+                    <p>
+                        AI applications, automation,
+                        intelligent assistants, and emerging possibilities.
+                    </p>
+                </div>
+
+                <div class="learning-item">
+                    <h3>Game Engines</h3>
+                    <p>
+                        Tools and technologies used to create
+                        interactive games and digital environments.
+                    </p>
+                </div>
+
+            </div>
+
         </section>
 
-        <section class="py-12 border-t border-neutral-800">
-            <h2 class="text-3xl font-bold mb-5">Goals</h2>
 
-            <p class="text-neutral-400 leading-7">
-                I want to become a software engineer, build useful technology, and hopefully start my own company one day.
+        <!-- GOALS -->
+
+        <section class="section goals-section" id="goals">
+
+            <div class="section-heading">
+                <p class="eyebrow">LOOKING AHEAD</p>
+                <h2>What's next<span>.</span></h2>
+            </div>
+
+            <p class="goals-description">
+                My long-term goal is to become a software engineer
+                and gain experience building real products.
+                Eventually, I want to create my own technology
+                company and develop projects that bring new ideas
+                to life.
             </p>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Contact<span>.</span></h2>
+            </div>
+
+            <p>
+                Interested in my projects or development work?
+                You can find my repositories and experiments on GitHub.
+            </p>
+
+            <a
+                href="https://github.com/Sri250745"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-primary"
+            >
+                Visit my GitHub
+            </a>
+
         </section>
 
     </main>
 
-    <footer class="border-t border-neutral-800 p-6 text-center text-sm text-neutral-600">
-        Sri Ponnam · 2026
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <p>Sri Ponnam</p>
+        <p>Designed and built with curiosity.</p>
+        <span>© 2026</span>
     </footer>
 
 </body>
